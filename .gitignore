@@ -36,9 +36,7 @@ __pycache__/
 ai_agent/workspace/01_Daily_Briefing/email_summary/
 # 백업 폴더
 ai_agent/workspace/99_Archive/
-# 자료 폴더: 내용은 제외하고 폴더 구조(.gitkeep)만 업로드
-ai_agent/workspace/02_Image/*
-!ai_agent/workspace/02_Image/.gitkeep
+# 자료 폴더: 내용은 제외하고 폴더 구조(.gitkeep)만 업로드 (02_Image는 2026-12-29부터 전체 업로드)
 ai_agent/workspace/03_Reports/*
 !ai_agent/workspace/03_Reports/.gitkeep
 ai_agent/workspace/05_Accounting/*
