@@ -1,0 +1,47 @@
+# ============================================
+# Git 업로드 제외 목록 (저장소 전체 · 단일 관리)
+# - 2026-12-29: ai_agent/.gitignore 규칙을 이 파일로 통합
+# - 보안 기준: ai_agent/README.md 1-2. 4번 "아카이빙, Mac 파일 규칙 및 보안"
+# - lecture1/_template_settings/.gitignore는 템플릿 복사용이라 별도 유지
+# ============================================
+
+# ---- 환경변수 / 인증 정보 (API 키, 비밀번호, 토큰) ----
+.env
+.env.*
+*.env
+*token*.json
+credentials*.json
+client_secret*.json
+# config 폴더는 통째로 제외
+ai_agent/config/
+
+# ---- Claude Code 개인 설정 (컴퓨터별 권한 설정) ----
+.claude/settings.local.json
+
+# ---- macOS 시스템 파일 ----
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+Icon?
+
+# ---- Python 캐시 ----
+__pycache__/
+*.pyc
+
+# ---- 개인정보가 담긴 업무 자료 ----
+# 메일 요약 보고서 (발신자 이메일 주소 포함)
+ai_agent/workspace/01_Daily_Briefing/email_summary/
+# 백업 폴더
+ai_agent/workspace/99_Archive/
+# 자료 폴더: 내용은 제외하고 폴더 구조(.gitkeep)만 업로드
+ai_agent/workspace/02_Image/*
+!ai_agent/workspace/02_Image/.gitkeep
+ai_agent/workspace/03_Reports/*
+!ai_agent/workspace/03_Reports/.gitkeep
+ai_agent/workspace/05_Accounting/*
+!ai_agent/workspace/05_Accounting/.gitkeep
+ai_agent/workspace/06_Kakao/*
+!ai_agent/workspace/06_Kakao/.gitkeep

@@ -1,0 +1,15 @@
+# ============================================
+# ai_web 파이썬 패키지 목록 (2026-12-29 작성)
+# 설치: pip3 install -r requirements.txt
+# ============================================
+#
+# 현재 프로젝트 스크립트는 파이썬 표준 라이브러리만 사용하므로
+# 별도로 설치할 외부 패키지가 없습니다.
+#
+# 확인한 스크립트 (.claude/skills/email-summary-daily/scripts/)
+#   - mail_common.py, fetch_unloaded.py, notion_load.py
+#   - 사용 모듈: email, imaplib, json, os, sys, re, html, datetime, urllib (모두 표준 라이브러리)
+#
+# 실행 확인 환경: Python 3.9.6 (macOS 기본 python3)
+#
+# 외부 패키지를 쓰는 스크립트가 추가되면 아래에 "패키지명==버전" 형식으로 적습니다.
