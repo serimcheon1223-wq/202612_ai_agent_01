@@ -8,7 +8,7 @@
 실제 환경 메모
 - 본문의 `config/`는 `ai_agent/config/`를 뜻한다. 키 변수명: `OPENWEATHER_API_KEY` (값은 절대 출력하지 않는다)
 - `Calendar_Manager.md`는 같은 폴더(`ai_agent/workspace/01_Daily_Briefing/Skill/`)에 있다.
-  일정은 구글 캘린더(`config/calender.env`, `client.json`)와 노션 캘린더(`config/calender.env`의 NOTION_*)에서 조회한다.
+  일정은 구글 캘린더(1번 `config/calender.env`·`client.json`, 2번 `config/calender01.env`·`client01.json`, 두 계정 동등 조회)와 노션 캘린더(`config/calender.env`의 NOTION_*)에서 조회한다.
 - `daily_briefing.md`는 같은 폴더(`ai_agent/workspace/01_Daily_Briefing/Skill/`)에 있다. 데일리 브리핑의 구성·순서·어투는 이 파일을 따른다.
 - OpenWeatherMap 무료 플랜 기준 조회 범위
   - 현재 날씨: `/data/2.5/weather` (기온·체감·습도·풍속·상태)

@@ -13,7 +13,7 @@ description: 사용자가 "/Briefing"(또는 /briefing, "Briefing", "데일리 �
 1. **지침 읽기:** 위 Skill 폴더의 `.md` 파일을 모두 먼저 읽는다. (새로 추가된 `.md`도 포함)
 2. **시각 확정:** 현재 날짜·요일·시각을 KST(`Asia/Seoul`)로 정하고, 오전·오후·저녁 실행 시간대를 판단한다. 월요일이면 주간 요약을 추가한다.
 3. **조회 (모두 읽기 전용):**
-   - 일정: 구글 캘린더(`config/calender.env`, `client.json`, `google_calendar_token.json`)와 노션 캘린더(`config/calender.env`의 NOTION_*). 오늘·내일, 3일 내 마감·무료취소, 월요일이면 이번 주.
+   - 일정: 구글 캘린더 2개 계정을 동등하게 조회(1번 `config/calender.env`·`client.json`·`google_calendar_token.json`, 2번 `config/calender01.env`·`client01.json`·`google_calendar_token01.json`)하고, 두 계정 모두 보조 캘린더 이름(8종)을 카테고리로 쓴다. 기본 캘린더에 남은 일정만 colorId·말머리로 보조 분류한다. 노션 캘린더(`config/calender.env`의 NOTION_*). 오늘·내일, 3일 내 마감·무료취소, 월요일이면 이번 주.
    - 날씨: OpenWeather(`config/weather.env`) — 현재 날씨, 3시간 예보, 대기질. 장소가 없거나 `[확인 필요]`이면 서울 기준 `장소 미확정`.
    - 메일: 네이버·구글 계정(`config/email.env`) IMAP 읽기 전용(BODY.PEEK). 최근 24시간·미확인 메일 우선. 공통 함수는 `.claude/skills/email-summary-daily/scripts/mail_common.py`를 재사용할 수 있다.
 4. **브리핑 작성:** `daily_briefing.md`의 채팅 브리핑 순서·표기(업무 → 개인, 상태 태그, 표 없이 글·목록)대로 보고한다.

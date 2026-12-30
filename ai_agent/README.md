@@ -168,12 +168,21 @@
 
 ## 3. 디렉토리 구조
 
-> 아래는 기존 README에 있던 내용으로, 그대로 유지합니다. (2026-12-29 `workspace/` 폴더 구성만 갱신)
+> 아래는 기존 README에 있던 내용으로, 그대로 유지합니다. (2026-12-29 `workspace/` 폴더 구성, 2026-12-30 `config/` 파일 목록 갱신)
 
 ```text
 ai_agent/
-├── config/
-│   ├── api.env                 # API 인증 정보 (Git 업로드 금지)
+├── config/                     # 폴더 전체 Git 업로드 금지 (값은 문서·화면에 출력하지 않음)
+│   ├── api.env                 # API 인증 정보
+│   ├── calender.env            # 구글 캘린더 1번 계정 클라이언트 + 노션 캘린더 연동
+│   ├── calender01.env          # 구글 캘린더 2번 계정 클라이언트
+│   ├── client.json             # 1번 계정 OAuth 클라이언트
+│   ├── client01.json           # 2번 계정 OAuth 클라이언트
+│   ├── google_calendar_token.json    # 1번 계정 인증 토큰 (약 7일마다 재인증)
+│   ├── google_calendar_token01.json  # 2번 계정 인증 토큰 (약 7일마다 재인증)
+│   ├── email.env               # 메일(IMAP) 연동
+│   ├── weather.env             # 날씨(OpenWeather) 연동
+│   ├── briefing.env            # 노션 데일리 브리핑 기록 연동
 │   └── settings.json           # 시스템 설정
 ├── workspace/
 │   ├── 01_Daily_Briefing/      # 메일 요약·초안·임시저장, 일정 브리핑, 일정 등록·삭제
@@ -216,3 +225,4 @@ ai_agent/
 | 2026-12-16 | 상단 안내문에 사용자 프로필 참조 경로(`system/about_me.md`) 연결 문구 추가 |
 | 2026-12-16 | 스타일 규칙을 `system/ai_style.md`로 일원화(SSOT): 1-1 성격·업무 태도 중 말투·설명 방식, 1-2.5 업무 보고, 2-2 이메일 보고 형식, 2-3 일정 보고 형식을 연결 문구로 교체. 상단에 `ai_style.md` 참조 추가, 폴더 구조에 `claude_prompt.md` 추가 |
 | 2026-12-29 | `workspace/` 폴더 구조 변경: 02_Image 신설, 04_Meeting_Minutes→03_Reports, 02_Trend_Reports→04_Trend, accounting→05_Accounting, 03_Inbox_Kakao→06_Kakao로 이름 변경, 빈 폴더(05_Summaries·06_Project·07_Event_Planning·email·schedule·summary) 삭제. 3장 디렉토리 구조와 `config/settings.json`의 `workspace_folders` 갱신. 이전본: `workspace/99_Archive/2026-12-29_폴더구조변경_백업/` |
+| 2026-12-30 | 3장 `config/` 구조에 실제 파일명 반영(구글 캘린더 2개 계정용 `calender01.env`·`client01.json`·토큰 파일 등, 값은 기재하지 않음). 이전본: `workspace/99_Archive/2026-12-30_2번계정연동_백업/README.md` |
